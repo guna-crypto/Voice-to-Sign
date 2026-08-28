@@ -49,7 +49,7 @@ Create a folder named `sign_language_images` and add your images following this 
 
 4. **Run the application**
 ```bash
-python python.py
+python Sign_lang.py
 ```
 
 ## Built With
