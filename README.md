@@ -67,4 +67,21 @@ python python.py
 ## Acknowledgments
 
 - Google Speech Recognition API
-- SRM Institute of Science and Technology
+## 📥 Download Options
+
+### Option 1: Clone with Git (Recommended)
+```bash
+git clone https://github.com/guna_crypto/Voice-to-Sign.git
+```
+
+### Option 2: Download ZIP
+1. Click the green **"Code"** button on this repository
+2. Select **"Download ZIP"**
+3. Extract the ZIP file to your desired location
+
+### Option 3: GitHub CLI
+```bash
+gh repo clone guna_crypto/Voice-to-Sign
+
+### Option 4: Download Individual Files
+Navigate to any file in the repository and click the **"Download raw file"** button (⬇️ icon) to download just that specific file.
